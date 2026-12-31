@@ -1,0 +1,26 @@
+# Temporary / cache files
+tmp*/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Regenerable 16:9 letterboxed intermediates (generated from 21:9 originals)
+storyboards_v3.4/kling_16x9/
+style_d/kling_16x9/
+
+# Large QC contact sheets (kept locally)
+style_d/qc_*.png
+
+# Earlier drafts & superseded raw clips (kept locally; final V3 film & all logs are tracked)
+storyboards/
+storyboards_v3.4/*.png
+!storyboards_v3.4/grid_*.png
+!storyboards_v3.4/master_gouache_*.png
+
+style_tests/*
+!style_tests/handdrawn_4styles_grid.png
+!style_tests/handdrawn_D_sumi_ukiyo.png
+
+videos/*.mp4
+!videos/FULL_2026_AI_BATTLE_styleD_V3_final.mp4
