@@ -8,11 +8,13 @@ Thumbs.db
 # Regenerable 16:9 letterboxed intermediates (generated from 21:9 originals)
 storyboards_v3.4/kling_16x9/
 style_d/kling_16x9/
+style_d/v4/kling_16x9/
 
 # Large QC contact sheets (kept locally)
 style_d/qc_*.png
+style_d/v4/qc_*.png
 
-# Earlier drafts & superseded raw clips (kept locally; final V3 film & all logs are tracked)
+# Earlier drafts & superseded raw clips (kept locally; final V3/V4 films & all logs are tracked)
 storyboards/
 storyboards_v3.4/*.png
 !storyboards_v3.4/grid_*.png
@@ -24,3 +26,4 @@ style_tests/*
 
 videos/*.mp4
 !videos/FULL_2026_AI_BATTLE_styleD_V3_final.mp4
+!videos/FULL_2026_AI_BATTLE_styleD_V4_final.mp4

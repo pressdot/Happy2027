@@ -1,8 +1,33 @@
-# 《破界·诸神混战》V3.4 可灵样片生成任务记录
+# 《破界·诸神混战》V4 终极完全体可灵任务总账本
 
-> **更新时间**：2026-12-31 09:38（北京时间）  
-> **全片总状态**：✅ **《破界·诸神混战》V3 风格 D 终极无瑕完全体（含 V3.6 + V3 两轮共 14 条补拍精修，累计 26 次成功可灵提交）全部 `COMPLETED`、逐帧解码 0 坏帧**  
-> **灵感值总账**：起始 `728` → 早期测试样片（`-120`）→ 风格 D V3.5 全套（`-376`）→ V3.6 补拍（`-132`）→ **V3 终极精修 Batch 1（`-56`）→ V3 终极精修 Batch 2（`-40`）** = **最终实测剩余 `4` 灵感值**（账实差额 `0`，零重复扣费、零凭证泄露）
+> **更新时间**：2026-12-31 11:50（北京时间）  
+> **全片总状态**：✅ **《破界·诸神混战》V4 终极完全体电影版（40 段因果闭环，新增 V4 全套 16 条因果与爆笑精修镜头，累计 42 次成功可灵提交）全部 `COMPLETED`、逐帧解码 0 坏帧**  
+> **灵感值总账**：起始 `728` → 早期测试样片（`-120`）→ 风格 D V3.5 全套（`-376`）→ V3.6 补拍（`-132`）→ V3 精修（`-96`）= `4` → **充值到账 `+400`（实测 `404.0`）** → **V4 Batch 1（`-52`）→ Batch 2（`-56`）→ Batch 3（`-56`）→ Batch 4（`-60`）** = **最终实测剩余 `180.0` 灵感值**（账实差额 `0`，零重复扣费、零凭证泄露）
+
+## V4 全量因果补完 × 爆笑精修 · 16 条明细（Batch 1–4，共 `56s` / `224` 灵感值）
+
+| 序号 | 片段 | 模式 / 时长 | 扣费 | `generationId` | 1080p 升级截止 | 本地文件 |
+| :---: | :--- | :---: | :---: | :--- | :---: | :--- |
+| V4-01 | 地上四角星小徽章飞上白石大门引出 Gemini | 首尾帧 / 3s | 12 | `AdW_-4Z9Cher1TwLBd_N5aBOuihpe2xkzMcH2y1KOwcYahgfI189Y27n9TQFWYsUEumv7KnU` | `2027-01-14 11:20` | `styleD_v4_01_badge_gate_3s.mp4` |
+| V4-02 | Qwen 震回 Gemini 星束→GPT 贴地切入重拳砸扇 | 首尾帧 / 3s | 12 | `Aeq3WaaFwtw9oflZDyobougv_LclrWx9JdxZfjgP2pogBAqsSzWmpCm2aN-14mvcX0SihmNQ` | `2027-01-14 11:22` | `styleD_v4_02_gem_gpt_qwen_3s.mp4` |
+| V4-03 | 水柱化深蓝墨海→DS 伴水墨蓝鲸破海高跃 | 首尾帧 / 3s | 12 | `AbfcpNf8XU5inI3gX0ctQt6948DHN5G_ZDk7MSiNxEiUHPfh6PfeXZGE6VnEmxLgUIV1cB-B` | `2027-01-14 11:23` | `styleD_v4_03_ds_leap_sea_3s.mp4` |
+| V4-04 | 浪花掀架→豆姐慌套黄色豆包奶龙头套+两鹈鹕逃走 | 单首帧 / 4s | 16 | `AS8BOC_uapf91TVES2CEv2JMa4kQmtaRuf85kG4ztJUK3f4B34TOULparx_9jVVjB4pwxwrI` | `2027-01-14 11:25` | `styleD_v4_04_doubao_flee_4s.mp4` |
+| V4-05 | 地面湿滑水渍踩石打滑→Claude 拥接（贴贴①升级） | 单首帧 / 4s | 16 | `Aegqsm2UBz0T5MPF5UTPoUD4bMLiT3vel_9jpSQmp7dOakbgTzjOoRP7oQu-QsvH2ok-iFQi` | `2027-01-14 11:23` | `styleD_v4_05_puddle_catch_4s.mp4` |
+| V4-06 | 水渍倒影星舰尾焰→高速仰摇追击高空 Grok | 首尾帧 / 3s | 12 | `ATWsoFqdXmF1eSAFPgI6KBaIQWBejj1NGnCbFI77Xb6KxItA8GV2_z6hIjvr4FBFqLAD54K6` | `2027-01-14 11:23` | `styleD_v4_06_grok_reflect_3s.mp4` |
+| V4-07 | 火星甩镜砸音箱→正确头饰 Kimi 翻身踏箱起手 | 首尾帧 / 3s | 12 | `ARAMEHySt0svq32gc0clSs3eVlTXeJzoZ9BELNfjD0lSmnS-MyzGL3T5ogQsEFHHlBfjoWc3` | `2027-01-14 11:24` | `styleD_v4_07_kimi_whip_3s.mp4` |
+| V4-08 | Kimi 音浪 + GLM 狐火夹击炸碎大 DS 水罩震退 | 单首帧 / 4s | 16 | `ATBa375ZuJI3K9Ygga0TGKDYUgYMWnkN9T3fBFmAX3m85ny6bjE09o6ZhVHBnGuKxzXM-Pyy` | `2027-01-14 11:27` | `styleD_v4_08_ds_vs_kimi_glm_4s.mp4` |
+| V4-09 | 大 DS 扑进木箱烟尘→缩回 Q 版小肥鱼雄赳赳返场 | 首尾帧 / 3s | 12 | `AYXH0yP-tdNvmKp6hv5_m6S8q40mUteBNW4WZyz_dDj4dawnXIc4WnEB5fET8wGBzRt2TbMI` | `2027-01-14 11:39` | `styleD_v4_09_ds_shrink_return_3s.mp4` |
+| V4-10 | 暗云漩涡降巨链→GPT 雷霆地球盾+Claude 5.5 出场 | 首尾帧 / 4s | 16 | `AbelD_htojbVFG5vuCpF00pVuuetjn55iSHVRrrdfRzOE3mOUDqXpxvAHm7klnTRnY_5qVQJ` | `2027-01-14 11:38` | `styleD_v4_10_terra_claude_4s.mp4` |
+| V4-11 | 延续上摇穿夜云→干净躲云猫猫惊醒弹跳燃星芒 | 首尾帧 / 3s | 12 | `AS986gRr9h5b3ky9dKEZhO4YfUwqJJG2B41GxtfJnj0dN4gGfcWbW8mOj-WZoUJ2jNqpzXZw` | `2027-01-14 11:37` | `styleD_v4_11_cat_awake_3s.mp4` |
+| V4-12 | Gemini 4 绿芯闪断冒烟→掀飞退守雪云高塔防护罩 | 单首帧 / 4s | 16 | `AR0j-6ybaHEMgIDVYlyQGKtMU2YO1_T7wtYqdbxUedQcnyYyV4DhOlg0WrNJiW6hFhUB1P4R` | `2027-01-14 11:39` | `styleD_v4_12_gemini_overload_4s.mp4` |
+| V4-13 | Skydive 冲击波擦裂高塔护盾→黑手趁乱偷蓝图 | 首尾帧 / 3s | 12 | `Aes8cx0KsJ24U_sn_BgM7gZ3j6dhw5WI7zBzM4vPV4LLRTz6NNCEg6w4uQbQhyw-p13AZJCO` | `2027-01-14 11:36` | `styleD_v4_13_skydive_heist_3s.mp4` |
+| V4-14 | 全程零红墙破雪冲锋→最后半秒朱砂红墙拔地急刹 | 首尾帧 / 4s | 16 | `Af05b3t4bjv8Y_Z51qmlWA-m1-C79tctSfvkHoZxEHv_KwilYUp0HtplIqkA1Y38RQeyhezW` | `2027-01-14 11:38` | `styleD_v4_14_redline_lastsec_4s.mp4` |
+| V4-15 | 【神梗】小 DS 圣光三闪憋大招→烟散还是小 DS | 单首帧 / 4s | 16 | `AdN3QY4h6vOB-nHiCN83XQX0g7YGHqYR7rrX1DJdgl3d-19ZTJRMpKOl6zCDD9Kyo5CTZYEq` | `2027-01-14 11:39` | `styleD_v4_15_chibi_ds_gag_4s.mp4` |
+| V4-16 | 晨曦微笑起身→环绕拉远九人聚首落定 2027 破晓 | 首尾帧 / 4s | 16 | `AY-fr_Yk0TduFYNU12ANw8zocg0xlswWAhoDAYIiMtS4jh_Aiuo4VEVjWiZVLuqGfB41w25V` | `2027-01-14 11:40` | `styleD_v4_16_dawn_reunion_4s.mp4` |
+
+> V4 完整 `workRef`、SHA-256、音轨与解码核验详见分账本：[jobs_v4_batch1.md](./jobs_v4_batch1.md)、[jobs_v4_batch2.md](./jobs_v4_batch2.md)、[jobs_v4_batch3.md](./jobs_v4_batch3.md)、[jobs_v4_batch4.md](./jobs_v4_batch4.md)。
+
+---
 
 ## V3 终极无瑕精修 · 7 条明细（Batch 1 + Batch 2，共 96 灵感值）
 
