@@ -1,8 +1,25 @@
-# 《破界·诸神混战》V4 终极完全体可灵任务总账本
+# 《破界·诸神混战》V6 终极无瑕完全体可灵任务总账本
 
-> **更新时间**：2026-12-31 11:50（北京时间）  
-> **全片总状态**：✅ **《破界·诸神混战》V4 终极完全体电影版（40 段因果闭环，新增 V4 全套 16 条因果与爆笑精修镜头，累计 42 次成功可灵提交）全部 `COMPLETED`、逐帧解码 0 坏帧**  
-> **灵感值总账**：起始 `728` → 早期测试样片（`-120`）→ 风格 D V3.5 全套（`-376`）→ V3.6 补拍（`-132`）→ V3 精修（`-96`）= `4` → **充值到账 `+400`（实测 `404.0`）** → **V4 Batch 1（`-52`）→ Batch 2（`-56`）→ Batch 3（`-56`）→ Batch 4（`-60`）** = **最终实测剩余 `180.0` 灵感值**（账实差额 `0`，零重复扣费、零凭证泄露）
+> **更新时间**：2026-12-31 14:35（北京时间）  
+> **全片总状态**：✅ **《破界·诸神混战》V6 终极无瑕导演电影版（42 段因果闭环，新增 V6 终极 8 条过渡与高光重拍镜头，累计 50 次成功可灵提交）全部 `COMPLETED`、逐帧解码 0 坏帧**  
+> **灵感值总账**：起始 `728` → 早期/V3 全程（`-724`）= `4` → 充值 `+400`（实测 `404.0`）→ V4 16 条（`-224.0`）= `180.0` → V5 导演动态重构（`0` 消耗）→ **V6 Batch 1（`-56.0`）→ Batch 2（`-56.0`）** = **最终实测剩余 `68.0` 灵感值**（账实差额 `0`，零重复扣费、零凭证泄露）
+
+## V6 终极无瑕补完 · 8 条明细（Batch 1–2，共 `28s` / `112` 灵感值）
+
+| 序号 | 片段 | 模式 / 时长 | 扣费 | `generationId` | 1080p 升级截止 | 本地文件 |
+| :---: | :--- | :---: | :---: | :--- | :---: | :--- |
+| V6-01 | 豆姐坐画架→浪扑翻画架吓飞画笔扯黄色奶龙头套 | 首尾帧 / 3s | 12 | `AZtVTMqTlFcmSOvcK2FfHVl3Z137ZWeYQw2ho-2jfgTCweX_26NxU-MEDWlfEpG7Cv_iGWbT` | `2027-01-14 14:13` | `styleD_v6_01_doubao_shock_3s.mp4` |
+| V6-02 | 大 DS 被 Kimi+GLM 轰飞翻滚捂头撞进木箱烟尘 | 首尾帧 / 3s | 12 | `AUPJUFH51vi21hBPwL5P_BWs1v37i_NUHhjQS118nnrgy-qDl_wKao1prXXicPpmI00iaL2P` | `2027-01-14 14:16` | `styleD_v6_02_ds_knocked_box_3s.mp4` |
+| V6-03 | 带 Kimi/GLM/Claude/GPT 围观吓呆→石化黑线的小 DS 变身 | 单首帧 / 4s | 16 | `AcUhiZ4Dx2M3zqN80LbKjE_a8-NtcqNwN6aA9A7icRJz7fVakRhO5YvnwhaktuEjznQNAbdP` | `2027-01-14 14:18` | `styleD_v6_03_chibi_ds_audience_4s.mp4` |
+| V6-04 | 星夜万米高空 GPT-6.3 群星白翼凌空出拳轰爆红叉护栏 | 首尾帧 / 4s | 16 | `AXvk8NsCLrMUGJIYK-dUOsuvfPYOqmrmZY50UT0vDi-BeNUchEvjeqG42i9-826vLns4Ooz3` | `2027-01-14 14:19` | `styleD_v6_04_gpt_aerial_punch_4s.mp4` |
+| V6-05 | 小龙虾抬头→白龙娘流星砸雪蓄拳闪电直轰逼近（零红墙） | 首尾帧 / 3s | 12 | `ATkR56zcWjJAFocrTOJm4l1M84w5YCmpPzB2Ytr1hzf9ijABPzhsCsRZS9g_OArxECuGdQ_j` | `2027-01-14 14:13` | `styleD_v6_05_gpt_dive_lobster_3s.mp4` |
+| V6-06 | Q 版小肥鱼扑进 Claude 怀里贴贴② + 狐耳 GLM 抄盒起跑 | 首尾帧 / 3s | 12 | `AfLHR-BZSopm98T12sot--TmcyyTL01AQ2zTJoYGx4ORQKn_2SBwv0hrUJRzTCOZNxP6I-wn` | `2027-01-14 14:17` | `styleD_v6_06_chibi_hug_glm_3s.mp4` |
+| V6-07 | 破冰和解：小龙虾递蓝图→白龙娘含笑轻触→蓝金晨光融雪 | 单首帧 / 4s | 16 | `AVN1l7xdTj5gTyjmgwK9BIlH56uql9uMn0YSSs8n5JiSuW-QeDmHPMY3iIA3bxtOvDh_QeD_` | `2027-01-14 14:18` | `styleD_v6_07_icebreak_reconcile_4s.mp4` |
+| V6-08 | 2027 清澈朝阳大结局：九人（含原版小肥鱼）自然迈步迎日出 | 单首帧 / 4s | 16 | `AQBf7ArNTgccCqV9PlR0FMXb3zIbbxqjYrW5dzLqbtSRS_qjTK9pOUaVoNrPTQ7bsQbuf9Ic` | `2027-01-14 14:24` | `styleD_v6_08_walk_to_dawn_4s.mp4` |
+
+> V6 完整 `workRef`、SHA-256、音轨与解码核验详见分账本：[jobs_v6_batch1.md](./jobs_v6_batch1.md)、[jobs_v6_batch2.md](./jobs_v6_batch2.md)。
+
+---
 
 ## V4 全量因果补完 × 爆笑精修 · 16 条明细（Batch 1–4，共 `56s` / `224` 灵感值）
 
