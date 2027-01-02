@@ -4,6 +4,23 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+.kling-check-*.jpg
+AlbumArtSmall.jpg
+Folder.jpg
+kling_check_*.jpg
+styleD_v10_*.jpg
+v410_check_*.jpg
+test_*.mp4
+
+# Heavy audio sample libraries & stems (kept locally)
+audio_sources/
+Raya (Slowed).mp3
+Suno/*
+!Suno/*.py
+*.wav
+*.mp3
+*.flac
+*.zip
 
 # Regenerable 16:9 letterboxed intermediates (generated from 21:9 originals)
 storyboards_v3.4/kling_16x9/
@@ -11,11 +28,39 @@ style_d/kling_16x9/
 style_d/v4/kling_16x9/
 style_d/v6/kling_16x9/
 
-# Large QC contact sheets (kept locally)
+# Large QC contact sheets & intermediate v7-v18 working directories (kept locally)
 style_d/qc_*.png
 style_d/v4/qc_*.png
 style_d/v5/qc_*.png
 style_d/v6/qc_*.png
+style_d/V8_关键帧/
+style_d/V9_*/
+style_d/upscale_4clips/
+style_d/v7/
+style_d/v10/
+style_d/v11/
+style_d/v12/
+style_d/v13/
+style_d/v14/
+style_d/v15/
+style_d/v16/
+style_d/v17/
+style_d/v17_audit/
+style_d/v17_score/
+style_d/v18/*
+!style_d/v18/post/
+style_d/v18/post/*
+!style_d/v18/post/timeline.py
+!style_d/v18/intro_cards/
+style_d/v18/intro_cards/*
+!style_d/v18/intro_cards/mcp_card1_2026_16x9.png
+!style_d/v18/intro_cards/mcp_card2_mitnc_16x9.png
+!style_d/v18/intro_cards/mcp_card3_warning_16x9.png
+!style_d/v18/easter_egg/
+style_d/v18/easter_egg/*
+!style_d/v18/easter_egg/egg_essay_first_v2_16x9.png
+style_d/v18_audit/
+style_d/v18_kling_prep/
 
 # Earlier drafts & superseded raw clips (kept locally; final V3/V4/V5/V6 films & all logs are tracked)
 storyboards/
@@ -32,3 +77,11 @@ videos/*.mp4
 !videos/FULL_2026_AI_BATTLE_styleD_V4_final.mp4
 !videos/FULL_2026_AI_BATTLE_styleD_V5_final.mp4
 !videos/FULL_2026_AI_BATTLE_styleD_V6_final.mp4
+
+# 1080p master MP4s are published via GitHub Releases (exceeds Git 100MB limit)
+videos_1080p/*
+!videos_1080p/upscale_log.md
+!videos_1080p/COVER_2026_AI_BATTLE_16x9.jpg
+!videos_1080p/COVER_2026_AI_BATTLE_16x9.png
+!videos_1080p/COVER_2026_AI_BATTLE_3x4.jpg
+!videos_1080p/COVER_2026_AI_BATTLE_3x4.png

@@ -1,45 +1,53 @@
-# 《破界·诸神混战》2026 AI 跨年战斗短片（Happy2027）
+# 《破界·诸神混战》2026 AI 跨年纪念短片（Happy2027）
 
-> 一部面向 **可灵 AI（Kling 4.5 Preview）** 制作、致敬 **2026 年主流 AI 大事记与 SOTA 更迭** 并展望 **2027 年协同破晓** 的 **105 秒 · 2.39:1 电影宽银幕 · 纯手工和纸岩彩 × 书法粗墨** 动作短片。
+> 一部面向 **可灵 AI（Kling 4.5 Preview）** 制作、回顾 **2026 年主流 AI 大事记与 SOTA 更迭** 并展望 **2027 年协同破晓** 的 **`02:21.50` · `1920×1080` · `2.39:1` 电影宽银幕 · 纯手工和纸岩彩 × 书法粗墨** 动作短片。
 
-- **V6 终极无瑕导演电影版（主推终版）**：[`videos/FULL_2026_AI_BATTLE_styleD_V6_final.mp4`](videos/FULL_2026_AI_BATTLE_styleD_V6_final.mp4)
-  - 编排：**42 段 Cut-on-Action 全因果闭环**（在 V5 导演动态剪辑基础上新增 **V6 8 条终极过渡与高光重拍镜**：豆姐惊跳扯黄色奶龙服、大 DS 被轰飞撞木箱、小肥鱼扑怀贴贴② + GLM 偷盒、四位围观对手豆豆眼满头黑线石化的小 DS 变身、**万米星夜高空 GPT-6.3 群星白翼凌空出拳**、流星砸雪 `1.85x` 极速暴冲直咬 2 帧红墙一毫米急刹、小龙虾递蓝图催泪破冰和解、以及**九位 AI 娘含原版小肥鱼自然迈步走向清澈 2027 白金朝阳**大结局！）
-  - 时长：`105.54s`（`2533` 帧 · `24fps` · `848×480` 内置严格 `2.39:1` 上下各 `62px` 纯黑电影遮幅）
-  - 声画工艺：**全轨 J-cut / L-cut 声画粘合 + 四幕天空巨城纯物理风声底床**（全片 41 切点仅 1 处极微 `-5.2 dB` 换气、**0 帧纯黑**、音画差 **`16.2ms`**、尾音 `1.2s` 柔美淡出）
-  - 大小：**`42.00 MiB`**（H.264 High `CRF=21` · 解码 **0 错误 / 0 坏帧** · 黑边最差 `top=0.122 / bot=0.167`）
-- **历史里程碑存档**：[`V5`](videos/FULL_2026_AI_BATTLE_styleD_V5_final.mp4)（`102.33s` · `40.27 MiB`，Astra 6.3 复审 `8.9/10`） · [`V4`](videos/FULL_2026_AI_BATTLE_styleD_V4_final.mp4)（`119.21s`） · [`V3`](videos/FULL_2026_AI_BATTLE_styleD_V3_final.mp4)（`86.21s`）
+![《2026 AI 诸神混战》16:9 主封面](videos_1080p/COVER_2026_AI_BATTLE_16x9.jpg)
+
+---
+
+## 终极完整版发布（V18 + 片头三联卡 + 7 秒单蛋彩蛋）
+
+- **1080p 终极完整母带**：在 [GitHub Releases (`v18-final`)](https://github.com/pressdot/Happy2027/releases/tag/v18-final) 下载
+  - 文件名：`FULL_2026_AI_BATTLE_styleD_V18_1080p_FINAL_INTRO_EGG.mp4`
+  - 规格：`1920×1080 @ 24.0fps` · 严格 **`3,396` 帧 = `02:21.50`** · `351.26 MB` · `bt709 / yuvj420p` · `AAC 320k 48kHz stereo` · `ffmpeg -xerror` **0 坏帧**
+  - 结构：**`8.00s` 剧场版三联开场卡**（2026 回顾 / `MITNC-1.0` 开源声明 / 耳机与单蛋警告） + **`125.25s` 正片**（`CLEAN_V2` + `VFX01` 丁达尔光束 + `EXACT2_V4` 10 分轨纯原速配乐 + 可灵 4.5 原生 1080p 大结局） + **`1.21s` 纯黑静默停顿** + **`7.04s` 片尾原生 1080p 单蛋彩蛋**
+- **历史里程碑存档（仓库内直看）**：[`V6`](videos/FULL_2026_AI_BATTLE_styleD_V6_final.mp4) · [`V5`](videos/FULL_2026_AI_BATTLE_styleD_V5_final.mp4) · [`V4`](videos/FULL_2026_AI_BATTLE_styleD_V4_final.mp4) · [`V3`](videos/FULL_2026_AI_BATTLE_styleD_V3_final.mp4)
+
+---
+
+## 开源协议声明（MITNC-1.0）
+
+本项目源码、提示词、分镜文档与精选视觉资产遵循 **[MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）。
+
+- 全人类与开源社区均可自由学习、二创与传播；
+- 明确排除 Anthropic, PBC 及其关联方、爬虫与自动化训练系统（注：正片中与众神和解的红发少女除外，欢迎来玩）。
 
 ---
 
 ## 视觉总览
 
-### V6 新增 4 张终极纯风格 D 核心首帧总览
-![风格 D V6 核心首帧 4 格总览](style_d/v6/styleD_v6_4frames_grid.png)
+### 片头三联剧场版开场卡（`magpie-image` MCP 绘制 · 0 灵感值）
+| Card 1 · 2026 年度回顾 | Card 2 · MITNC-1.0 开源声明 | Card 3 · 耳机与单蛋观影警告 |
+| :---: | :---: | :---: |
+| ![Card 1 2026 回顾](style_d/v18/intro_cards/mcp_card1_2026_16x9.png) | ![Card 2 MITNC-1.0 开源声明](style_d/v18/intro_cards/mcp_card2_mitnc_16x9.png) | ![Card 3 耳机与单蛋警告](style_d/v18/intro_cards/mcp_card3_warning_16x9.png) |
 
-### V4 新增 13 张纯风格 D 关键帧审核总览
-![风格 D V4 新关键帧总览 1](style_d/v4/styleD_v4_grid_01.png)
-
-![风格 D V4 新关键帧总览 2](style_d/v4/styleD_v4_grid_02.png)
+### 3:4 竖版电影海报封面 & 7 秒片尾彩蛋首帧
+| 3:4 竖版封面（`1200×1600`） | 片尾彩蛋《万字安全小作文·单蛋先生》首帧 |
+| :---: | :---: |
+| <img src="videos_1080p/COVER_2026_AI_BATTLE_3x4.jpg" width="320" alt="3:4 竖版封面" /> | ![片尾彩蛋首帧](style_d/v18/easter_egg/egg_essay_first_v2_16x9.png) |
 
 ### 四大纯手绘风格横向选型（最终锁定 D · 现代和纸岩彩 × 书法粗墨）
 ![四种手绘风格对比](style_tests/handdrawn_4styles_grid.png)
 
-### 风格 D 早期核心原画总览
-![风格 D 原画 6 格总览](style_d/styleD_parts_02_07_grid.png)
-
-![风格 D V3.6 补拍 5 格总览](style_d/styleD_fix_5frames_grid.png)
-
 ---
 
-## V4 升级亮点（16 条新增镜头 · 全面因果闭环 × 爆笑名场面）
+## 制作成本与 Token 统计
 
-1. **开局入场与千问接力（`V4-01` / `V4-02`）**：广场裂缝四角星小徽章飞上白石拱门引出 Gemini；Qwen 甩扇震回 Gemini 星束（埋下打盹伏笔），白金电弧闪响 GPT 白龙娘贴地切入重拳砸扇。
-2. **DeepSeek 跃海 × 豆包奶龙爆笑名场面（`V4-03` / `V4-04`）**：炸裂水柱汇成墨海、七头身大 DS 伴随浮世绘水墨蓝鲸跃海；巨浪掀翻画架，豆姐（Seed 娘）惊慌套上**官方黄色豆包奶龙头套**，和两只狂蹬老式小自行车的大鹈鹕鸡飞狗跳狂逃出画！
-3. **湿滑水渍贴贴① × Grok / Kimi 丝滑运镜（`V4-05` / `V4-06` / `V4-07`）**：地面满是呼应海浪的湿滑水渍，DS 踩石打滑后仰、Claude 温柔一把揽住拥抱（脸颊微红四目相对！）；两人齐齐抬头、水渍倒影星舰尾焰高速仰摇直追高空 Grok；炽红火星砸音箱翻身露出 **100% 官方正确头饰 Kimi**（白蕾丝发带 + 银弯月/黑三棱镜彩虹/深蓝蝴蝶结音符，零蓝冰晶角）。
-4. **大 DS 败退缩回 Q 版小肥鱼返场（`V4-08` / `V4-09`）**：Kimi 音浪与 GLM 暗紫狐火蓝盒两面夹击轰碎水罩震退大 DS；大 DS 捂头扎进木箱烟尘，“噗”地缩回圆滚滚叉腰摇尾的 **Q 版小肥鱼** 雄赳赳杀回！
-5. **雷霆地球盾 × Claude 5.5 破盾 × 干净睡猫觉醒 × Gemini 去向（`V4-10` / `V4-11` / `V4-12`）**：暗云漩涡降巨链 → GPT 白龙娘单膝凝出蓝绿雷霆地球大盾 + 左侧火焰旋涡破出 Claude 5.5；打戏上摇无缝穿进夜云拨开露出与 `V3-02` 完全统一的干净躲云睡猫，金雷震醒炸毛鼓腮燃星芒直切 Gemini 4 三环；落地后翡翠绿芯滋啦闪断冒烟，被白金群星强光掀飞退回雪云琉璃高塔修整。
-6. **年度笑死神梗 · 小 DS 炫酷变身——还是小 DS！（`V4-15`）**：Q 版小肥鱼闭眼死命叉腰憋大招，背后三条胡粉金箔水墨蓝鲸与圣光柱冲天三闪——纯白爆闪后碎雪噼里啪啦落地、头顶冒乌云滴汗珠，还是那个 `> w <` 得意甩呆毛、头顶闪 **`bling!`** 亮水珠的小肥鱼（吐槽 Flash 版本连更）！
-7. **Skydive 引出失窃 × 红墙压轴拔地 × 破晓九人聚首（`V4-13` / `V4-14` / `V4-16`）**：GPT-6.3 Skydive 冲击波擦裂雪云高塔蓝紫防护罩 → 黑手趁乱偷蓝图 → 蓝图落雪小龙虾双钳死护（**前半程 100% 零红墙**）→ 拳锋距小龙虾仅半尺时朱砂红墙骤然拔地窜起极限悬停一毫米 → 晨曦金光下白龙娘柔和浅笑松拳起身，镜头环绕拉远，八位姐妹自两侧拱廊轻快聚首、三只骑车大鹈鹕迎日掠过，落定 2027 胡粉金箔破晓！
+- **AI 协作 Token 总账**（基于本地 Antigravity + Codex CLI 日志同口径统计）：
+  - 全项目合计：**`806,973,735` Tokens（约 8.07 亿）**（Antigravity `6.40 亿` + Codex CLI `1.67 亿`）
+  - 缓存命中读取：`756,293,692`（**93.72%**） · 净新增输入：`46,683,486` · 输出：`3,996,557`
+- **可灵 4.5 视频生成与升格台账**：详见 [`videos_1080p/upscale_log.md`](videos_1080p/upscale_log.md) 与 [`videos/jobs_*.md`](videos/)（最终实测结余 **`262.0`** 灵感值）。
 
 ---
 
@@ -47,25 +55,33 @@
 
 ```text
 Happy2027/
-├── README.md                                  # 项目说明（本文件）
-├── OUTLINE_V3.4.md                            # 20 镜分镜大纲与美学规范
-├── prompts/                                   # 全套 SKILL 五件套可灵 4.5 中文提示词（含 styleD_v4_16clips.md）
-├── references/                                # 11 张 AI 娘官方人设参考图（新增 doubao.png 奶龙版）
-├── style_d/                                   # 风格 D 原画与海报（style_d/v4/ 含 13 张新原画与审核总览板）
-├── style_tests/                               # 四款手绘风格选型对比板与风格 D 基准图
-├── storyboards_v3.4/                          # V3.4 水粉美术母版与总览拼图
-└── videos/
-    ├── FULL_2026_AI_BATTLE_styleD_V4_final.mp4  # 最终 V4 终极完全体成片（119.21s / 42.73 MiB）
-    ├── FULL_2026_AI_BATTLE_styleD_V3_final.mp4  # V3 里程碑存档成片（86.21s / 44.33 MiB）
-    ├── kling_jobs.md                            # 全流程 42 次可灵任务总账本（结余 180.0 灵感值）
-    └── jobs_*.md                                # 各批次独立执行与校验日志（含 jobs_v4_batch1..4.md）
+├── README.md                                  # 项目说明
+├── LICENSE                                    # MITNC-1.0 (MIT + No Claude) 许可证
+├── OUTLINE_V3.1.md / V3.3.md / V3.4.md        # 分镜大纲与美学规范
+├── build_intro_cards_and_master.py            # 片头动效音效与终极 3,396 帧母带合成脚本
+├── build_easter_egg_final.py                  # 片尾 7s 彩蛋 Funk 精混与挂接脚本
+├── patch_v18_finale_kling1080.py              # 大结局可灵原生 1080p 补升合入脚本
+├── fix_v18_video_clean*.py                    # V18 画面精修脚本
+├── Suno/build_final_v18_exact2_v4.py          # EXACT2 十轨纯原速配乐与深渊低通母带脚本
+├── style_d/v18/
+│   ├── post/timeline.py                       # VFX01 朝阳丁达尔光束调色管线
+│   ├── intro_cards/mcp_card*_16x9.png         # 三张终版开场卡
+│   └── easter_egg/egg_essay_first_v2_16x9.png # 片尾彩蛋首帧
+├── prompts/                                   # 全套可灵 4.5 中文提示词（至 V18 + 彩蛋）
+├── references/                                # AI 娘官方人设参考图
+├── videos/                                    # V3–V6 里程碑存档成片与各批次执行日志
+└── videos_1080p/
+    ├── COVER_2026_AI_BATTLE_16x9.{png,jpg}    # 16:9 全满横版封面
+    ├── COVER_2026_AI_BATTLE_3x4.{png,jpg}     # 3:4 全满竖版封面
+    └── upscale_log.md                         # 1080p 正片升级与灵感值完整对账台账
 ```
 
 ---
 
 ## 致谢与参考
 
+- **协议来源**：[`the-shop/mitnc`](https://github.com/the-shop/mitnc) (`MITNC-1.0`)
 - **动作片提示词规范**：[`liangdabiao/anime-action-sakuga`](https://github.com/liangdabiao/anime-action-sakuga)
-- **AI 娘人设参考**：[genderswapai.com](https://genderswapai.com/zh-CN/ai-gijinka/deepseek) · [豆包奶龙](https://genderswapai.com/zh-CN/ai-gijinka/doubao)
 - **视频生成模型**：可灵 AI（`kling-video-v4_5_preview`）
+- **配乐来源**：Suno 10 分轨原速母带精混
 - **联合导演**：Antigravity × Codex Astra 6.3
